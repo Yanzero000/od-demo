@@ -21,3 +21,8 @@ Docs/
 # 系统文件
 .DS_Store
 Thumbs.db
+
+# 本地面试文档与机器相关文件
+*.docx
+gen_interview_*.py
+*.sln.DotSettings.user
